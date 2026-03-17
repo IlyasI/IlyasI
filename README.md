@@ -1,5 +1,7 @@
 # Ilyas Ibragimov
 
+> **Open to senior backend, data, and platform engineering opportunities** — [Resume](https://ilyasi.com/resume.pdf) | [Email](mailto:ilyas.ibragimov@outlook.com)
+
 **Senior Software Developer** building platform infrastructure and LLM-powered systems at quantitative hedge funds.
 
 Currently at **Two Sigma**, where I'm the sole backend engineer on a firm-wide cost transparency platform — 8+ data sources, 15 TB of usage data daily, $80MM+ in annual spend. I also built their firm-wide metrics platform and drove early dbt adoption across the firm.
